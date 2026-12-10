@@ -2,4 +2,4 @@
 :HL["/_next/static/css/eb1598cadbe5a9bb.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"pokemon-survivor","h":64,"c":"$Q2"}]]
-0:{"b":"PggXl3Q_IHyeucW6SLHxU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"L2CCscv0YLc_VqWsrWCyp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
